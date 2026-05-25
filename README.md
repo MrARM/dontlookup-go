@@ -5,6 +5,12 @@ This repository contains a native Go rewrite of the original Python
 shape and output conventions while avoiding the Kaitai/Python hot path for
 faster full-capture parsing.
 
+## Attribution
+
+This project is a rewrite of the original Don't Look Up Python tool. The
+original project is licensed under the MIT License with the copyright notice
+`Copyright (c) 2025 Annie Dai`; that notice is preserved in `LICENSE`.
+
 ## Build
 
 ```bash
